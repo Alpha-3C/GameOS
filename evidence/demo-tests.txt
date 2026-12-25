@@ -1,0 +1,18 @@
+python3 scripts/probes.py --case FS-004
+PASS FS-004 FS-004 ok
+1/1 passed
+python3 scripts/probes.py --case MENU-003
+PASS MENU-003 exit cancelled, confirmed, guest shutdown
+1/1 passed
+python3 scripts/probes.py --case PACE-001
+PASS PACE-001 busy/sleep, invalid rates and catch-up
+1/1 passed
+python3 scripts/probes.py --case PRESENT-001
+PASS PRESENT-001 51/100 partial frames
+1/1 passed
+python3 scripts/probes.py --case PRESENT-002
+PASS PRESENT-002 0/100 partial frames
+1/1 passed
+python3 scripts/probes.py --case SYNC
+PASS SYNC SYNC: passed
+1/1 passed

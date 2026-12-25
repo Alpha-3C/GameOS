@@ -1,0 +1,30 @@
+low=5 high=6
+PASS MUSIC pause x2, loop, 20.05s, 32/32 music windows
+BOOT: kernel_main
+BOOT: BSS zero
+MUSIC: ready
+pause=1
+pause=0
+pause=1
+pause=0
+blocks=1500
+producer_wakes=797
+empty=0
+loops=1
+
+low=2 high=6
+PASS MUSIC pause x2, loop, 20.00s, 32/32 music windows
+BOOT: kernel_main
+BOOT: BSS zero
+MUSIC: ready
+pause=1
+pause=0
+pause=1
+pause=0
+blocks=1500
+producer_wakes=353
+empty=1
+loops=1
+
+queue empty: 0 -> 1
+PASS wake reduction: 797 -> 353, reduction 55.7%

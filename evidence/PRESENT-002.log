@@ -1,0 +1,4 @@
+BOOT: kernel_main
+BOOT: BSS zero
+render_us=132763
+PRESENT ready

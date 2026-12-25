@@ -1,0 +1,10 @@
+BOOT: kernel_main
+BOOT: BSS zero
+PACE start
+idle=0
+p99_interval=17
+idle=1879
+p99_interval=17
+old_overdue=5
+next_interval=16
+PACE done

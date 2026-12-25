@@ -1,0 +1,39 @@
+PASS REWIND-001 empty history, resumed, continuous PCM 1.41s
+PASS REWIND-002 22 slots, oldest retained frame 30, continuous PCM 8.01s
+PASS REWIND-003 branch 105, new snapshot 150, continuous PCM 4.36s
+PASS SAVE-001 1 exact restores and 10-frame checks, continuous PCM 14.53s
+PASS SAVE-002 empty, ROM, version, size, payload rejected, continuous PCM 1.02s
+PASS SAVE-003 3 exact restores and 10-frame checks, continuous PCM 4.07s
+PASS REPLAY-001 120 frames, 2 matching checkpoints per pass
+PASS COMPARE 977 frames, 16 matching checkpoints per pass
+PASS PROF-001 overlay toggled
+PASS PROF-002 1075 ticks, 659 switches, overwritten 1460
+PASS PROF-003 1053 ticks, 685 switches, overwritten 1535
+PASS PROF-004 10000 calls off/on us [80, 5422]
+PASS PROF-005 1054 ticks, 684 switches, overwritten 1495
+PASS SCHED-003 [('0', '123', '41', '0', '3'), ('1', '129', '17', '0', '3'), ('2', '130', '19', '0', '2')]
+PASS FS-001 FS-001 ok
+PASS FS-002 FS-002 ok
+PASS FS-003 FS-003 ok
+PASS FS-004 FS-004 ok
+PASS REPLAY-002 REPLAY-002 ok
+PASS REPLAY-003 REPLAY-003 ok
+PASS RESCUE ball 14.43, missed 16.99, released 18.72, 26.74s, continuous PCM 26.80s
+PASS PRESENT-001 50/100 partial frames
+PASS PRESENT-002 0/100 partial frames
+PASS PACE-001 busy/sleep, invalid rates and catch-up
+PASS SYNC SYNC: passed
+PASS MUSIC pause x2, loop, 20.05s, 32/32 music windows
+PASS PLAY 1207 frames, 59-60 fps, max 16 ms, paddle 180..264
+PASS LIVE 1321 frames, 45-60 fps, max 30 ms, paddle 172..256, 24.04s, 32/32 music windows
+PASS KEYS x=228,268,312, stationary after release
+PASS SCHED SCHED: preempted
+PASS BOOT BOOT: GameOS ready
+PASS LCD (480, 320) 4 colors
+PASS AUDIO 2.84s, 18 matching windows
+PASS GBA (480, 320) 37 colors, frames=[1, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 360, 390, 420, 450, 480, 510, 540, 570, 600]
+PASS PAGE PAGE: recovered
+PASS HEAP HEAP: merged
+PASS IRQ IRQ: resumed
+PASS FAULT PANIC: halted at 0x60010ac4
+38/38 passed

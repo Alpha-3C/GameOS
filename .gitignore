@@ -1,0 +1,11 @@
+/build/
+/cache/
+__pycache__/
+
+*.zip
+*.pdf
+*.tex
+*.mp4
+!demo.mp4
+.env*
+.vscode/

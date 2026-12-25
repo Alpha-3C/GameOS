@@ -1,0 +1,379 @@
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+Copyright (c) 2003-2023 Fabrice Bellard and the QEMU Project developers
+arm-none-eabi-gcc (15:13.2.rel1-2) 13.2.1 20231009
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+--- PRESENT-001 #1 ---
+PASS PRESENT-001 51/100 partial frames
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+render_us=136515
+PRESENT ready
+--- PRESENT-001 #2 ---
+PASS PRESENT-001 49/100 partial frames
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+render_us=131087
+PRESENT ready
+--- PRESENT-001 #3 ---
+PASS PRESENT-001 51/100 partial frames
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+render_us=131080
+PRESENT ready
+--- PRESENT-002 #1 ---
+PASS PRESENT-002 0/100 partial frames
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+render_us=138051
+PRESENT ready
+--- PRESENT-002 #2 ---
+PASS PRESENT-002 0/100 partial frames
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+render_us=138345
+PRESENT ready
+--- PRESENT-002 #3 ---
+PASS PRESENT-002 0/100 partial frames
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+render_us=132735
+PRESENT ready
+--- PACE-001 #1 ---
+PASS PACE-001 busy/sleep, invalid rates and catch-up
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+PACE start
+idle=0
+p99_interval=17
+idle=1879
+p99_interval=17
+old_overdue=5
+next_interval=16
+PACE done
+--- PACE-001 #2 ---
+PASS PACE-001 busy/sleep, invalid rates and catch-up
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+PACE start
+idle=0
+p99_interval=17
+idle=1879
+p99_interval=17
+old_overdue=5
+next_interval=16
+PACE done
+--- PACE-001 #3 ---
+PASS PACE-001 busy/sleep, invalid rates and catch-up
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+PACE start
+idle=0
+p99_interval=17
+idle=1879
+p99_interval=17
+old_overdue=5
+next_interval=16
+PACE done
+--- PROF-004 #1 ---
+PASS PROF-004 10000 calls off/on us [80, 4756]
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+GPAK: mounted 4
+state_bytes=397312
+history_capacity=22
+GBA: reset
+PLAY: ready
+down=32768
+trace_off_us=80
+trace_on_us=4756
+up=32768
+--- PROF-004 #2 ---
+PASS PROF-004 10000 calls off/on us [79, 4503]
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+GPAK: mounted 4
+state_bytes=397312
+history_capacity=22
+GBA: reset
+PLAY: ready
+down=32768
+trace_off_us=79
+trace_on_us=4503
+up=32768
+--- PROF-004 #3 ---
+PASS PROF-004 10000 calls off/on us [80, 7346]
+1/1 passed
+BOOT: kernel_main
+BOOT: BSS zero
+GPAK: mounted 4
+state_bytes=397312
+history_capacity=22
+GBA: reset
+PLAY: ready
+down=32768
+trace_off_us=80
+trace_on_us=7346
+up=32768
+PASS COMPARE 976 frames, 16 matching checkpoints per pass
+1/1 passed
+{
+  "rom": 408310596,
+  "frames": 976,
+  "changes": [
+    [
+      241,
+      8
+    ],
+    [
+      245,
+      0
+    ],
+    [
+      301,
+      1
+    ],
+    [
+      305,
+      0
+    ],
+    [
+      360,
+      1
+    ],
+    [
+      365,
+      0
+    ],
+    [
+      421,
+      1
+    ],
+    [
+      425,
+      0
+    ],
+    [
+      482,
+      1
+    ],
+    [
+      486,
+      0
+    ],
+    [
+      541,
+      1
+    ],
+    [
+      545,
+      0
+    ],
+    [
+      600,
+      1
+    ],
+    [
+      604,
+      0
+    ],
+    [
+      661,
+      1
+    ],
+    [
+      665,
+      0
+    ],
+    [
+      671,
+      16
+    ],
+    [
+      675,
+      0
+    ],
+    [
+      722,
+      1
+    ],
+    [
+      726,
+      0
+    ],
+    [
+      731,
+      32
+    ],
+    [
+      735,
+      0
+    ],
+    [
+      780,
+      1
+    ],
+    [
+      783,
+      0
+    ],
+    [
+      788,
+      16
+    ],
+    [
+      791,
+      0
+    ],
+    [
+      841,
+      1
+    ],
+    [
+      844,
+      0
+    ],
+    [
+      849,
+      32
+    ],
+    [
+      852,
+      0
+    ],
+    [
+      901,
+      1
+    ],
+    [
+      904,
+      0
+    ],
+    [
+      909,
+      16
+    ],
+    [
+      912,
+      0
+    ],
+    [
+      961,
+      1
+    ],
+    [
+      964,
+      0
+    ],
+    [
+      969,
+      32
+    ],
+    [
+      972,
+      0
+    ]
+  ],
+  "checkpoints": [
+    [
+      60,
+      650334465
+    ],
+    [
+      120,
+      1171971101
+    ],
+    [
+      180,
+      1171971101
+    ],
+    [
+      240,
+      1171971101
+    ],
+    [
+      300,
+      1892425921
+    ],
+    [
+      360,
+      2596596677
+    ],
+    [
+      420,
+      2117474445
+    ],
+    [
+      480,
+      3529327920
+    ],
+    [
+      540,
+      1933632872
+    ],
+    [
+      600,
+      73766500
+    ],
+    [
+      660,
+      2753580117
+    ],
+    [
+      720,
+      2793089916
+    ],
+    [
+      780,
+      2115820177
+    ],
+    [
+      840,
+      2841065161
+    ],
+    [
+      900,
+      4141676258
+    ],
+    [
+      960,
+      422937417
+    ]
+  ],
+  "runs": [
+    {
+      "mode": 0,
+      "samples": 976,
+      "p99": 42,
+      "empty": 0,
+      "delay": 3
+    },
+    {
+      "mode": 1,
+      "samples": 976,
+      "p99": 43,
+      "empty": 0,
+      "delay": 4
+    },
+    {
+      "mode": 2,
+      "samples": 976,
+      "p99": 43,
+      "empty": 0,
+      "delay": 4
+    }
+  ]
+}
